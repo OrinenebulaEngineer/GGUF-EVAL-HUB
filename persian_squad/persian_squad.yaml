@@ -1,0 +1,2 @@
+task: persian_squad
+class: !function autqa_task.AUTSquadv

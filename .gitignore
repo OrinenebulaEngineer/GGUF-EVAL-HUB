@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+results/
+models/
+*.gguf
+.DS_Store
+third_party/
+build/
