@@ -33,7 +33,7 @@ cmake .. -DLLAMA_BUILD_SERVER=ON -DLLAMA_CUDA=OFF -DCMAKE_BUILD_TYPE=Release
 
 ```bash
 hf download bartowski/gemma-2-27b-it-GGUF 
-  --include `<span>`"gemma-2-27b-it-Q6_K.gguf"`<span>` 
+  --include "gemma-2-27b-it-Q6_K.gguf" 
   --local-dir ~/gguf_server/models 
   --local-dir-use-symlinks False`</code></div>``</div></pre>`
 ```
